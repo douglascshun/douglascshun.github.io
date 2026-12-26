@@ -70,7 +70,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['443/tcp   open   backend', '3000/tcp  open   full-stack', '5432/tcp  open   postgres', '8443/tcp  open   appsec'],
-        foot: '40 certificações · top 6% THM · 1º Liga de Ouro',
+        foot: '43 certificações · top 6% THM · 1º Liga de Ouro',
         done: 'Nmap done: 1 host up',
       },
       ui: {
@@ -165,7 +165,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['443/tcp   open   backend', '3000/tcp  open   full-stack', '5432/tcp  open   postgres', '8443/tcp  open   appsec'],
-        foot: '40 certifications · top 6% THM · 1st Gold League',
+        foot: '43 certifications · top 6% THM · 1st Gold League',
         done: 'Nmap done: 1 host up',
       },
       ui: {
