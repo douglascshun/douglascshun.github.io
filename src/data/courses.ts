@@ -51,7 +51,7 @@ export const modules: Module[] = [
     id: 'sec-04',
     n: '04',
     program: { pt: 'MBA em Segurança da Informação · Uniamérica', en: 'MBA in Information Security · Uniamérica' },
-    status: 'planned',
+    status: 'done',
     title: { pt: 'Módulo 4 · Tópicos Especiais', en: 'Module 4 · Special Topics' },
     disciplines: {
       pt: ['Tópicos Especiais de Tecnologia', 'Carreira & Diversidade', 'Gestão e Atualidades'],

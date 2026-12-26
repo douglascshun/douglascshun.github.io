@@ -15,7 +15,7 @@ export const posSeguranca: ProjectContent = {
     { label: { pt: 'Módulos', en: 'Modules' }, value: '4' },
     { label: { pt: 'Disciplinas', en: 'Disciplines' }, value: '32+' },
     { label: { pt: 'Aulas', en: 'Lessons' }, value: '256+' },
-    { label: { pt: 'Status', en: 'Status' }, value: '3/4' },
+    { label: { pt: 'Status', en: 'Status' }, value: '4/4' },
   ],
   highlights: [
     {
@@ -54,12 +54,12 @@ export const posSeguranca: ProjectContent = {
         pt: [
           'Módulo 1 (concluído): Networking, Cybersecurity Essentials, Endpoint Security, Network Defense.',
           'Módulos 2 e 3 (concluídos): Cloud Security, Threat Management, CyberOps, Network Security, CSIRT, IoT, Privacy & Data Governance.',
-          'Módulo 4 (a iniciar): Tópicos Especiais, Carreira e Atualidades.',
+          'Módulo 4 (concluído): Tópicos Especiais, Carreira e Atualidades.',
         ],
         en: [
           'Module 1 (done): Networking, Cybersecurity Essentials, Endpoint Security, Network Defense.',
           'Modules 2 and 3 (completed): Cloud Security, Threat Management, CyberOps, Network Security, CSIRT, IoT, Privacy & Data Governance.',
-          'Module 4 (upcoming): Special Topics, Career and Current Affairs.',
+          'Module 4 (completed): Special Topics, Career and Current Affairs.',
         ],
       },
     },
