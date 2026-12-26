@@ -70,7 +70,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['22/tcp    open   red-team', '443/tcp   open   appsec', '8080/tcp  open   automation', '5432/tcp  open   software-eng'],
-        foot: '38 certificações · top 6% THM · OSCP em preparação',
+        foot: '40 certificações · top 6% THM · OSCP em preparação',
         done: 'Nmap done: 1 host up',
       },
       ui: {
@@ -165,7 +165,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['22/tcp    open   red-team', '443/tcp   open   appsec', '8080/tcp  open   automation', '5432/tcp  open   software-eng'],
-        foot: '38 certifications · top 6% THM · OSCP in preparation',
+        foot: '40 certifications · top 6% THM · OSCP in preparation',
         done: 'Nmap done: 1 host up',
       },
       ui: {

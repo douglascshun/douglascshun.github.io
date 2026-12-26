@@ -29,13 +29,15 @@ const CYBRARY_PERFIL = 'https://app.cybrary.it/profile/DevelopedCondor7752'
 // O LinkedIn não expõe URL pública por item, então este é o destino possível.
 const LINKEDIN_CERTS = 'https://www.linkedin.com/in/cshunderlick/details/certifications/'
 
-/** Fonte: LinkedIn > Licenças e certificados (38 itens, conferido em 26/12/2026).
+/** Fonte: LinkedIn > Licenças e certificados (40 itens, conferido em 26/12/2026).
  *  Ordem: em andamento, depois mais recente primeiro (a ordenação é feita aqui embaixo). */
 const lista: Cert[] = [
   { name: 'OSCP', issuer: 'OffSec', status: 'progress', note: { pt: 'Em preparação', en: 'In preparation' } },
   { name: 'TryHackMe · Top 6%', issuer: 'TryHackMe', status: 'done', url: 'https://tryhackme.com/p/D.r4bbi7', note: { pt: 'Ranking global', en: 'Global ranking' } },
 
   // Pós em Engenharia de Software (Uniamérica)
+  { name: 'Programação Extrema', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
+  { name: 'Essencial DataBase', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
   { name: 'Metodologias de Desenvolvimento de Software', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
   { name: 'Gerenciamento Avançado de Projetos', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
   { name: 'Interface de Software', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
