@@ -9,6 +9,8 @@ export type LinkedInPost = {
   url: string
   /** AAAA-MM-DD */
   date: string
+  /** Impressões do post, foto de 26/12/2026 na página de atividade do perfil. */
+  views: number
   title: Loc
   excerpt: Loc
   tags: string[]
@@ -19,76 +21,83 @@ export type LinkedInPost = {
  * destaques aqui. Para automatizar: o bot `automacao-linkedin` pode anexar
  * cada publicação a este arquivo (ou a um posts.json) a cada post.
  */
-/** Mais recente primeiro. */
+/** Mais visto primeiro. Fora da lista: posts de busca de vaga e repetidos. */
 export const linkedinPosts: LinkedInPost[] = [
   {
-    url: post('7516219933094158336'),
-    date: '2026-10-14',
-    title: { pt: 'Rodei um pentest em mim mesmo', en: 'I ran a pentest on myself' },
+    url: post('7349209058123444224'),
+    date: '2025-07-10',
+    views: 7301,
+    title: { pt: 'Como eu reinventei meu acesso remoto', en: 'How I reinvented my remote access' },
     excerpt: {
-      pt: 'Escopo: os últimos 12 meses. Diploma de ADS, TCC do MBA entregue, a segunda pós em andamento e Top 6% no TryHackMe.',
-      en: 'Scope: the last 12 months. My systems degree, MBA thesis delivered, a second postgraduate program underway and Top 6% on TryHackMe.',
+      pt: 'Do RDP preso à rede local a uma malha privada com Tailscale e WireGuard: acesso de qualquer lugar, sem abrir porta no roteador.',
+      en: 'From RDP stuck on the local network to a private mesh with Tailscale and WireGuard: access from anywhere, with no open ports on the router.',
     },
-    tags: ['Carreira', 'RedTeam', 'AppSec'],
+    tags: ['Tailscale', 'WireGuard'],
   },
   {
-    url: post('7505759827617361920'),
-    date: '2026-09-15',
-    title: { pt: 'MBA em Segurança da Informação: resumo do meu TCC entregue', en: 'MBA in Information Security: my thesis summary, delivered' },
+    url: post('7402470697442127873'),
+    date: '2025-12-04',
+    views: 7188,
+    title: { pt: 'Relatório de pentest público: root shell em menos de 2 horas', en: 'Public pentest report: root shell in under 2 hours' },
     excerpt: {
-      pt: 'Vídeo com o resumo do TCC do MBA, o fechamento de um ciclo de estudo em segurança da informação.',
-      en: 'A video summary of my MBA thesis, closing a full cycle of information security study.',
+      pt: 'Relatório de 24 páginas da máquina Poster (TryHackMe): RCE via PostgreSQL exposto, escalada até root e plano de remediação.',
+      en: 'A 24-page report on the Poster machine (TryHackMe): RCE through an exposed PostgreSQL, escalation to root and a remediation plan.',
     },
-    tags: ['MBA', 'TCC', 'SegurançaDaInformação'],
+    tags: ['Pentest', 'PostgreSQL'],
   },
   {
-    url: post('7505065931044376576'),
-    date: '2026-09-14',
-    title: { pt: 'Pitch do MBA em Segurança da Informação feito', en: 'MBA in Information Security pitch, done' },
+    url: post('7403579271824179200'),
+    date: '2025-12-07',
+    views: 1496,
+    title: { pt: 'Relatório de invasão: máquina Meow, do Hack The Box', en: 'Pentest report: the Meow machine from Hack The Box' },
     excerpt: {
-      pt: 'Apresentação do pitch final do MBA em Segurança da Informação.',
-      en: 'Final pitch for the MBA in Information Security, presented.',
+      pt: 'Telnet exposto com login de root sem senha, CVSS 10.0 e comprometimento total em cerca de 5 minutos.',
+      en: 'Exposed Telnet with passwordless root login, CVSS 10.0 and full compromise in about 5 minutes.',
     },
-    tags: ['MBA', 'Pitch'],
+    tags: ['RedTeam', 'HackTheBox'],
   },
   {
-    url: post('7481817014886588416'),
-    date: '2026-07-11',
-    title: { pt: 'A nuvem não é uma fortaleza por padrão', en: 'The cloud is not a fortress by default' },
+    url: post('7386701360810950656'),
+    date: '2025-10-22',
+    views: 975,
+    title: { pt: 'Ethical Hacking: um dos 56 concluintes entre 180 inscritos', en: 'Ethical Hacking: one of 56 graduates out of 180 applicants' },
     excerpt: {
-      pt: 'Para um Red Teamer, a nuvem é um mapa de pontos de intrusão e persistência: IAM permissivo, APIs expostas, buckets públicos, imagens de contêiner e supply chain desatualizadas.',
-      en: 'To a Red Teamer, the cloud is a map of intrusion and persistence points: permissive IAM, exposed APIs, public buckets, outdated container images and supply chain.',
+      pt: 'Conclusão da turma 06 do curso de Introdução ao Ethical Hacking da Academia do Hacker Ético (EHA/IFRN).',
+      en: 'Completed class 06 of the Introduction to Ethical Hacking course by Academia do Hacker Ético (EHA/IFRN).',
     },
-    tags: ['RedTeam', 'CloudSecurity'],
+    tags: ['EthicalHacking', 'IFRN'],
   },
   {
-    url: post('7443769846238027776'),
-    date: '2026-03-28',
-    title: { pt: 'É oficial: Tecnólogo em Análise e Desenvolvimento de Sistemas', en: 'It\'s official: Associate degree in Systems Analysis and Development' },
+    url: post('7389334628211290112'),
+    date: '2025-10-29',
+    views: 699,
+    title: { pt: '60 horas de Ethical Hacking na prática', en: '60 hands-on hours of Ethical Hacking' },
     excerpt: {
-      pt: 'A base para as duas pós em andamento, Segurança da Informação e Engenharia de Software.',
-      en: 'The foundation for my two ongoing postgraduate programs, Information Security and Software Engineering.',
+      pt: 'Reconhecimento, scanning, exploração e relatório de vulnerabilidades, com estudo de pentest web em paralelo.',
+      en: 'Recon, scanning, exploitation and vulnerability reporting, with web pentest study alongside.',
     },
-    tags: ['ADS', 'Formatura'],
+    tags: ['EthicalHacking', 'Pentest'],
   },
   {
-    url: post('7441667549475282944'),
-    date: '2026-03-23',
-    title: { pt: 'Disponibilidade x confidencialidade sob a ótica do Red Team', en: 'Availability vs confidentiality through a Red Team lens' },
+    url: post('7345240665812807680'),
+    date: '2025-06-29',
+    views: 588,
+    title: { pt: '1º lugar na Liga de Ouro do TryHackMe', en: '1st place in the TryHackMe Gold League' },
     excerpt: {
-      pt: 'Menor privilégio, criptografia em repouso e em trânsito, backups isolados e pentest recorrente.',
-      en: 'Least privilege, encryption at rest and in transit, isolated backups and recurring pentests.',
+      pt: 'Uma semana de labs de segurança ofensiva e defensiva contra cerca de 30 participantes.',
+      en: 'A week of offensive and defensive security labs against about 30 participants.',
     },
-    tags: ['RedTeam', 'CIA'],
+    tags: ['TryHackMe', 'CTF'],
   },
   {
-    url: post('7439493569196843009'),
-    date: '2026-03-17',
-    title: { pt: 'Firewall de última geração sem PSI sólida é castelo de cartas', en: 'A next-gen firewall without a solid security policy is a house of cards' },
+    url: post('7398086519829286913'),
+    date: '2025-11-22',
+    views: 418,
+    title: { pt: 'As 4 principais escolas de pentest e como diferem na prática', en: 'The 4 main schools of pentesting and how they differ in practice' },
     excerpt: {
-      pt: 'O vetor humano e a falha de processo continuam sendo as rotas mais baratas para um atacante.',
-      en: 'The human vector and process failures remain the cheapest routes for an attacker.',
+      pt: 'OSSTMM, NIST, OWASP e outras: filosofia, foco, estrutura do relatório e público ideal de cada uma.',
+      en: 'OSSTMM, NIST, OWASP and more: philosophy, focus, report structure and ideal audience for each.',
     },
-    tags: ['PSI', 'Governança'],
+    tags: ['OSSTMM', 'OWASP'],
   },
 ]

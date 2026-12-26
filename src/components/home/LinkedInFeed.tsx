@@ -15,6 +15,8 @@ const fmt = (iso: string, lang: Lang) =>
     year: 'numeric',
   })
 
+const fmtViews = (n: number, lang: Lang) => n.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR', { useGrouping: 'always' })
+
 export default function LinkedInFeed() {
   const { t, L, lang } = useLoc()
   const [destaque, ...resto] = linkedinPosts
@@ -54,10 +56,10 @@ export default function LinkedInFeed() {
           <Corners />
           <div className="relative flex items-center justify-between font-mono text-[11px] uppercase tracking-wider">
             <span className="flex items-center gap-2 text-neon-soft">
-              <span className="h-1.5 w-1.5 animate-pulse bg-neon" /> {t('ui.latest')}
+              <span className="h-1.5 w-1.5 animate-pulse bg-neon" /> {t('ui.mostViewed')}
             </span>
             <time dateTime={destaque.date} className="text-ink-muted">
-              {fmt(destaque.date, lang)}
+              {fmtViews(destaque.views, lang)} {t('feed.views')} · {fmt(destaque.date, lang)}
             </time>
           </div>
           <h3 className="relative mt-8 font-display text-3xl font-extrabold leading-[1.05] text-ink group-hover:text-white md:text-4xl">
@@ -89,7 +91,7 @@ export default function LinkedInFeed() {
                 className="group grid min-h-[72px] grid-cols-[1fr_auto] items-center gap-x-4 py-4 transition-colors"
               >
                 <time dateTime={p.date} className="col-span-2 font-mono text-[11px] uppercase tracking-wider text-ink-muted">
-                  {fmt(p.date, lang)} · {p.tags.slice(0, 2).map((tg) => `#${tg}`).join(' ')}
+                  {fmtViews(p.views, lang)} {t('feed.views')} · {fmt(p.date, lang)}
                 </time>
                 <span className="mt-1 font-display text-[1.05rem] font-bold leading-snug text-ink transition-colors group-hover:text-neon-soft">
                   {L(p.title)}
