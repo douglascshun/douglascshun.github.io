@@ -30,12 +30,16 @@ const CYBRARY_PERFIL = 'https://app.cybrary.it/profile/DevelopedCondor7752'
 const LINKEDIN_CERTS = 'https://www.linkedin.com/in/cshunderlick/details/certifications/'
 
 /** Fonte: LinkedIn > Licenças e certificados (40 itens, conferido em 26/12/2026),
- *  mais 3 microcertificados emitidos no mesmo dia, conferidos nos PDFs.
+ *  mais 7 microcertificados emitidos no mesmo dia, conferidos nos PDFs.
  *  Ordem: em andamento, depois mais recente primeiro (a ordenação é feita aqui embaixo). */
 const lista: Cert[] = [
   { name: 'TryHackMe · Top 6%', issuer: 'TryHackMe', status: 'done', url: 'https://tryhackme.com/p/D.r4bbi7', note: { pt: 'Ranking global', en: 'Global ranking' } },
 
   // Pós em Engenharia de Software (Uniamérica)
+  { name: 'Gestão do Tempo', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
+  { name: 'Análise de Dados e BI para Tomada de Decisão', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
+  { name: 'Cloud diversity AWS', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
+  { name: 'Arquitetura e Modelagem de Dados', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
   { name: 'Plataformas para Desenvolvimento em Nuvem', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
   { name: 'Arquitetura de BI e Big Data', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
   { name: 'Estruturas de Dados para Sistemas Inteligentes', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },

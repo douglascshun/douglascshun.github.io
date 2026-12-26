@@ -84,7 +84,7 @@ export const modules: Module[] = [
     id: 'eng-03',
     n: '03',
     program: { pt: 'Pós em Engenharia de Software · Uniamérica', en: 'Postgraduate in Software Engineering · Uniamérica' },
-    status: 'progress',
+    status: 'done',
     title: { pt: 'Módulo 3 · Nuvem e análise', en: 'Module 3 · Cloud & analytics' },
     disciplines: {
       pt: ['Arquitetura e Modelagem de Dados', 'Análise de Dados e BI para Tomada de Decisão', 'Cloud diversity AWS', 'Plataformas para Desenvolvimento em Nuvem'],
