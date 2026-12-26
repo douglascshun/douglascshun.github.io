@@ -17,7 +17,7 @@ export const resources = {
         contact: 'contato',
       },
       hero: {
-        role: 'Engenheiro de Software · Segurança Ofensiva / Red Team · AppSec',
+        role: 'Desenvolvedor de Software · Backend e Full Stack · Segurança Ofensiva e AppSec',
         cmd: 'offensive-security --red-team --always-learning',
         tagline: 'Eu construo, quebro e documento sistemas, com foco em segurança ofensiva e automação.',
         ctaProjects: 'ver projetos',
@@ -70,7 +70,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['22/tcp    open   red-team', '443/tcp   open   appsec', '8080/tcp  open   automation', '5432/tcp  open   software-eng'],
-        foot: '37 certificações · top 6% THM · OSCP em preparação',
+        foot: '38 certificações · top 6% THM · OSCP em preparação',
         done: 'Nmap done: 1 host up',
       },
       ui: {
@@ -112,7 +112,7 @@ export const resources = {
         contact: 'contact',
       },
       hero: {
-        role: 'Software Engineer · Offensive Security / Red Team · AppSec',
+        role: 'Software Developer · Backend and Full Stack · Offensive Security and AppSec',
         cmd: 'offensive-security --red-team --always-learning',
         tagline: 'I build, break and document systems, focused on offensive security and automation.',
         ctaProjects: 'view projects',
@@ -165,7 +165,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['22/tcp    open   red-team', '443/tcp   open   appsec', '8080/tcp  open   automation', '5432/tcp  open   software-eng'],
-        foot: '37 certifications · top 6% THM · OSCP in preparation',
+        foot: '38 certifications · top 6% THM · OSCP in preparation',
         done: 'Nmap done: 1 host up',
       },
       ui: {
