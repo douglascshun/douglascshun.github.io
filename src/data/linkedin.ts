@@ -26,8 +26,8 @@ export const linkedinPosts: LinkedInPost[] = [
     date: '2026-10-14',
     title: { pt: 'Rodei um pentest em mim mesmo', en: 'I ran a pentest on myself' },
     excerpt: {
-      pt: 'Escopo: os últimos 12 meses. 34 certificações, diploma de ADS, TCC do MBA entregue, a segunda pós em andamento e Top 6% no TryHackMe.',
-      en: 'Scope: the last 12 months. 34 certifications, my systems degree, MBA thesis delivered, a second postgraduate program underway and Top 6% on TryHackMe.',
+      pt: 'Escopo: os últimos 12 meses. Diploma de ADS, TCC do MBA entregue, a segunda pós em andamento e Top 6% no TryHackMe.',
+      en: 'Scope: the last 12 months. My systems degree, MBA thesis delivered, a second postgraduate program underway and Top 6% on TryHackMe.',
     },
     tags: ['Carreira', 'RedTeam', 'AppSec'],
   },
