@@ -62,7 +62,7 @@ export const modules: Module[] = [
     id: 'eng-01',
     n: '01',
     program: { pt: 'Pós em Engenharia de Software · Uniamérica', en: 'Postgraduate in Software Engineering · Uniamérica' },
-    status: 'progress',
+    status: 'done',
     title: { pt: 'Módulo 1 · Construção e gestão', en: 'Module 1 · Building & management' },
     disciplines: {
       pt: ['Lógica de Programação com Java', 'Metodologias de Desenvolvimento de Software', 'Interface de Software', 'Gerenciamento Avançado de Projetos'],
@@ -73,7 +73,7 @@ export const modules: Module[] = [
     id: 'eng-02',
     n: '02',
     program: { pt: 'Pós em Engenharia de Software · Uniamérica', en: 'Postgraduate in Software Engineering · Uniamérica' },
-    status: 'planned',
+    status: 'done',
     title: { pt: 'Módulo 2 · Dados e XP', en: 'Module 2 · Data & XP' },
     disciplines: {
       pt: ['Essencial DataBase', 'Estruturas de Dados para Sistemas Inteligentes', 'Arquitetura de BI e Big Data', 'Programação Extrema'],
@@ -84,7 +84,7 @@ export const modules: Module[] = [
     id: 'eng-03',
     n: '03',
     program: { pt: 'Pós em Engenharia de Software · Uniamérica', en: 'Postgraduate in Software Engineering · Uniamérica' },
-    status: 'planned',
+    status: 'progress',
     title: { pt: 'Módulo 3 · Nuvem e análise', en: 'Module 3 · Cloud & analytics' },
     disciplines: {
       pt: ['Arquitetura e Modelagem de Dados', 'Análise de Dados e BI para Tomada de Decisão', 'Cloud diversity AWS', 'Plataformas para Desenvolvimento em Nuvem'],
