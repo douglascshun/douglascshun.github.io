@@ -18,8 +18,8 @@ export const resources = {
       },
       hero: {
         role: 'Desenvolvedor de Software · Backend e Full Stack · Segurança Ofensiva e AppSec',
-        cmd: 'offensive-security --red-team --always-learning',
-        tagline: 'Eu construo, quebro e documento sistemas, com foco em segurança ofensiva e automação.',
+        cmd: 'full-stack --secure-by-design --always-learning',
+        tagline: 'Eu construo, quebro e documento sistemas: backend e full stack, com segurança como diferencial.',
         ctaProjects: 'ver projetos',
         ctaAbout: 'sobre mim',
         scroll: 'role para explorar',
@@ -69,8 +69,8 @@ export const resources = {
       scan: {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
-        rows: ['22/tcp    open   red-team', '443/tcp   open   appsec', '8080/tcp  open   automation', '5432/tcp  open   software-eng'],
-        foot: '40 certificações · top 6% THM · OSCP em preparação',
+        rows: ['443/tcp   open   backend', '3000/tcp  open   full-stack', '5432/tcp  open   postgres', '8443/tcp  open   appsec'],
+        foot: '40 certificações · top 6% THM · 1º Liga de Ouro',
         done: 'Nmap done: 1 host up',
       },
       ui: {
@@ -113,8 +113,8 @@ export const resources = {
       },
       hero: {
         role: 'Software Developer · Backend and Full Stack · Offensive Security and AppSec',
-        cmd: 'offensive-security --red-team --always-learning',
-        tagline: 'I build, break and document systems, focused on offensive security and automation.',
+        cmd: 'full-stack --secure-by-design --always-learning',
+        tagline: 'I build, break and document systems: backend and full stack, with security as my edge.',
         ctaProjects: 'view projects',
         ctaAbout: 'about me',
         scroll: 'scroll to explore',
@@ -164,8 +164,8 @@ export const resources = {
       scan: {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
-        rows: ['22/tcp    open   red-team', '443/tcp   open   appsec', '8080/tcp  open   automation', '5432/tcp  open   software-eng'],
-        foot: '40 certifications · top 6% THM · OSCP in preparation',
+        rows: ['443/tcp   open   backend', '3000/tcp  open   full-stack', '5432/tcp  open   postgres', '8443/tcp  open   appsec'],
+        foot: '40 certifications · top 6% THM · 1st Gold League',
         done: 'Nmap done: 1 host up',
       },
       ui: {

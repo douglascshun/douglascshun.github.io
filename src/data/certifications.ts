@@ -32,7 +32,6 @@ const LINKEDIN_CERTS = 'https://www.linkedin.com/in/cshunderlick/details/certifi
 /** Fonte: LinkedIn > Licenças e certificados (40 itens, conferido em 26/12/2026).
  *  Ordem: em andamento, depois mais recente primeiro (a ordenação é feita aqui embaixo). */
 const lista: Cert[] = [
-  { name: 'OSCP', issuer: 'OffSec', status: 'progress', note: { pt: 'Em preparação', en: 'In preparation' } },
   { name: 'TryHackMe · Top 6%', issuer: 'TryHackMe', status: 'done', url: 'https://tryhackme.com/p/D.r4bbi7', note: { pt: 'Ranking global', en: 'Global ranking' } },
 
   // Pós em Engenharia de Software (Uniamérica)
@@ -94,7 +93,7 @@ const lista: Cert[] = [
 
 export const certifications: Cert[] = [...lista]
   // Certificado concluído sem credencial própria cai na seção de certificados do LinkedIn.
-  // Em andamento (ex.: OSCP) fica sem link, porque ainda não há credencial.
+  // Em andamento (ex.: uma certificação em curso) fica sem link, porque ainda não há credencial.
   .map((c) => (c.url || c.status === 'progress' ? c : { ...c, url: LINKEDIN_CERTS }))
   .sort((a, b) => {
     if (a.status !== b.status) return a.status === 'progress' ? -1 : 1

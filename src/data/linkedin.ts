@@ -26,8 +26,8 @@ export const linkedinPosts: LinkedInPost[] = [
     date: '2026-10-14',
     title: { pt: 'Rodei um pentest em mim mesmo', en: 'I ran a pentest on myself' },
     excerpt: {
-      pt: 'Escopo: os últimos 12 meses. 34 certificações, diploma de ADS, TCC do MBA entregue, a segunda pós em andamento, Top 6% no TryHackMe e o CTIwatch.cloud.',
-      en: 'Scope: the last 12 months. 34 certifications, my systems degree, MBA thesis delivered, a second postgraduate program underway, Top 6% on TryHackMe and CTIwatch.cloud.',
+      pt: 'Escopo: os últimos 12 meses. 34 certificações, diploma de ADS, TCC do MBA entregue, a segunda pós em andamento e Top 6% no TryHackMe.',
+      en: 'Scope: the last 12 months. 34 certifications, my systems degree, MBA thesis delivered, a second postgraduate program underway and Top 6% on TryHackMe.',
     },
     tags: ['Carreira', 'RedTeam', 'AppSec'],
   },
@@ -90,15 +90,5 @@ export const linkedinPosts: LinkedInPost[] = [
       en: 'The human vector and process failures remain the cheapest routes for an attacker.',
     },
     tags: ['PSI', 'Governança'],
-  },
-  {
-    url: post('7438761449407283201'),
-    date: '2026-03-15',
-    title: { pt: 'Apresentando o CTIwatch.cloud', en: 'Introducing CTIwatch.cloud' },
-    excerpt: {
-      pt: 'Projeto pessoal open-source de Threat Intelligence, em alfa: 218 mil+ indicadores, 7.300+ CVEs, 3.700+ threat actors e 20 feeds contínuos, em Node.js e Next.js.',
-      en: 'A personal open-source Threat Intelligence project, in alpha: 218k+ indicators, 7,300+ CVEs, 3,700+ threat actors and 20 continuous feeds, built with Node.js and Next.js.',
-    },
-    tags: ['ThreatIntel', 'CTI', 'OpenSource'],
   },
 ]

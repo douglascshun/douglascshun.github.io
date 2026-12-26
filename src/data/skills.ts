@@ -9,6 +9,21 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
+    key: 'eng',
+    title: { pt: 'Engenharia & Automação', en: 'Engineering & Automation' },
+    accent: '#FFA500',
+    skills: [
+      { name: 'Python', level: 90 },
+      { name: 'Backend (FastAPI, Node.js, Java, SQL)', level: 80 },
+      { name: 'TypeScript / React / Next.js', level: 74 },
+      { name: 'Dados (PostgreSQL, pgvector, Odoo)', level: 78 },
+      { name: 'IA (Gemini, LLMs para OCR, Ollama, Whisper, MCP)', level: 75 },
+      { name: 'GitHub Actions / CI-CD', level: 85 },
+      { name: 'Docker / AWS', level: 72 },
+      { name: 'Bash / PowerShell', level: 82 },
+    ],
+  },
+  {
     key: 'red',
     title: { pt: 'Red Team / Ofensivo', en: 'Red Team / Offensive' },
     accent: '#ff4d5e',
@@ -41,18 +56,6 @@ export const skillGroups: SkillGroup[] = [
       { name: 'Risk Management (NIST RMF)', level: 78 },
       { name: 'Privacy by Design', level: 76 },
       { name: 'ISO 27001 / Frameworks', level: 74 },
-    ],
-  },
-  {
-    key: 'eng',
-    title: { pt: 'Engenharia & Automação', en: 'Engineering & Automation' },
-    accent: '#FFA500',
-    skills: [
-      { name: 'Python', level: 90 },
-      { name: 'Bash / PowerShell', level: 82 },
-      { name: 'TypeScript / React', level: 74 },
-      { name: 'GitHub Actions / CI-CD', level: 85 },
-      { name: 'Docker', level: 72 },
     ],
   },
 ]
