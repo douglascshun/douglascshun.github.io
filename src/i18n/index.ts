@@ -1,5 +1,6 @@
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
+import { certifications } from '../data/certifications'
 
 const stored = typeof localStorage !== 'undefined' ? localStorage.getItem('lang') : null
 
@@ -70,7 +71,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['443/tcp   open   backend', '3000/tcp  open   full-stack', '5432/tcp  open   postgres', '8443/tcp  open   appsec'],
-        foot: '47 certificações · top 6% THM · 1º Liga de Ouro',
+        foot: `${certifications.length} certificações · top 6% THM · 1º Liga de Ouro`,
         done: 'Nmap done: 1 host up',
       },
       ui: {
@@ -165,7 +166,7 @@ export const resources = {
         cmd: 'nmap -sV douglas',
         head: 'PORT      STATE  SERVICE',
         rows: ['443/tcp   open   backend', '3000/tcp  open   full-stack', '5432/tcp  open   postgres', '8443/tcp  open   appsec'],
-        foot: '47 certifications · top 6% THM · 1st Gold League',
+        foot: `${certifications.length} certifications · top 6% THM · 1st Gold League`,
         done: 'Nmap done: 1 host up',
       },
       ui: {

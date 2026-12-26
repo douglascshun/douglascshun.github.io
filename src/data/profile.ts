@@ -1,4 +1,5 @@
 import type { Loc } from '../i18n/useLoc'
+import { certifications } from './certifications'
 
 export const profile = {
   name: 'Douglas Cshunderlick',
@@ -23,7 +24,7 @@ export const profile = {
     { value: 6, suffix: '%', label: { pt: 'Top TryHackMe', en: 'Top TryHackMe' } as Loc },
     { value: 5, suffix: '', label: { pt: 'Projetos públicos', en: 'Public projects' } as Loc },
     { value: 256, suffix: '+', label: { pt: 'Aulas documentadas', en: 'Lessons documented' } as Loc },
-    { value: 47, suffix: '', label: { pt: 'Certificações', en: 'Certifications' } as Loc },
+    { value: certifications.length, suffix: '', label: { pt: 'Certificações', en: 'Certifications' } as Loc },
   ],
   contacts: [
     { kind: 'github', label: { pt: 'GitHub', en: 'GitHub' } as Loc, value: '@douglascshun', href: 'https://github.com/douglascshun' },

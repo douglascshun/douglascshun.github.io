@@ -31,10 +31,9 @@ const LINKEDIN_CERTS = 'https://www.linkedin.com/in/cshunderlick/details/certifi
 
 /** Fonte: LinkedIn > Licenças e certificados (40 itens, conferido em 26/12/2026),
  *  mais 7 microcertificados emitidos no mesmo dia, conferidos nos PDFs.
- *  Ordem: em andamento, depois mais recente primeiro (a ordenação é feita aqui embaixo). */
+ *  Ordem: em andamento, depois mais recente primeiro (a ordenação é feita aqui embaixo).
+ *  Só certificados: ranking (Top 6% do TryHackMe) fica fora, porque os totais do site saem desta lista. */
 const lista: Cert[] = [
-  { name: 'TryHackMe · Top 6%', issuer: 'TryHackMe', status: 'done', url: 'https://tryhackme.com/p/D.r4bbi7', note: { pt: 'Ranking global', en: 'Global ranking' } },
-
   // Pós em Engenharia de Software (Uniamérica)
   { name: 'Gestão do Tempo', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
   { name: 'Análise de Dados e BI para Tomada de Decisão', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
