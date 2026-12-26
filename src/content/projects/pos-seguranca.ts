@@ -53,12 +53,12 @@ export const posSeguranca: ProjectContent = {
       body: {
         pt: [
           'Módulo 1 (concluído): Networking, Cybersecurity Essentials, Endpoint Security, Network Defense.',
-          'Módulos 2 e 3 (em progresso): Cloud Security, Threat Management, CyberOps, Network Security, CSIRT, IoT, Privacy & Data Governance.',
+          'Módulos 2 e 3 (concluídos): Cloud Security, Threat Management, CyberOps, Network Security, CSIRT, IoT, Privacy & Data Governance.',
           'Módulo 4 (a iniciar): Tópicos Especiais, Carreira e Atualidades.',
         ],
         en: [
           'Module 1 (done): Networking, Cybersecurity Essentials, Endpoint Security, Network Defense.',
-          'Modules 2 and 3 (in progress): Cloud Security, Threat Management, CyberOps, Network Security, CSIRT, IoT, Privacy & Data Governance.',
+          'Modules 2 and 3 (completed): Cloud Security, Threat Management, CyberOps, Network Security, CSIRT, IoT, Privacy & Data Governance.',
           'Module 4 (upcoming): Special Topics, Career and Current Affairs.',
         ],
       },

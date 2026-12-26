@@ -14,6 +14,10 @@ const MICRO: Loc = {
   pt: 'Micro certificado · Pós em Segurança da Informação',
   en: 'Micro-credential · Postgraduate in Information Security',
 }
+const MICRO_ES: Loc = {
+  pt: 'Micro certificado · Pós em Engenharia de Software',
+  en: 'Micro-credential · Postgraduate in Software Engineering',
+}
 const UNI = 'Uniamérica'
 const CISCO = 'Cisco Networking Academy'
 const CYBRARY = 'Cybrary'
@@ -25,11 +29,16 @@ const CYBRARY_PERFIL = 'https://app.cybrary.it/profile/DevelopedCondor7752'
 // O LinkedIn não expõe URL pública por item, então este é o destino possível.
 const LINKEDIN_CERTS = 'https://www.linkedin.com/in/cshunderlick/details/certifications/'
 
-/** Fonte: LinkedIn > Licenças e certificados (34 itens, conferido em 14/10/2026).
+/** Fonte: LinkedIn > Licenças e certificados (37 itens, conferido em 26/12/2026).
  *  Ordem: em andamento, depois mais recente primeiro (a ordenação é feita aqui embaixo). */
 const lista: Cert[] = [
   { name: 'OSCP', issuer: 'OffSec', status: 'progress', note: { pt: 'Em preparação', en: 'In preparation' } },
   { name: 'TryHackMe · Top 6%', issuer: 'TryHackMe', status: 'done', url: 'https://tryhackme.com/p/D.r4bbi7', note: { pt: 'Ranking global', en: 'Global ranking' } },
+
+  // Pós em Engenharia de Software (Uniamérica)
+  { name: 'Gerenciamento Avançado de Projetos', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
+  { name: 'Interface de Software', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
+  { name: 'Lógica de Programação com Java', issuer: UNI, issued: '2026-12', status: 'done', note: MICRO_ES },
 
   // Pós em Segurança da Informação (Uniamérica)
   { name: 'Data Mapping and Privacy Governance', issuer: UNI, issued: '2026-05', status: 'done', note: MICRO },

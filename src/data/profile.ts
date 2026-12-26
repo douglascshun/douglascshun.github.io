@@ -6,16 +6,16 @@ export const profile = {
   alias: 'r4bbi7',
   avatar: 'https://github.com/douglascshun.png',
   role: {
-    pt: 'Engenheiro de Software · Segurança Ofensiva / Red Team · AppSec',
-    en: 'Software Engineer · Offensive Security / Red Team · AppSec',
+    pt: 'Desenvolvedor de Software · Backend e Full Stack · Segurança Ofensiva e AppSec',
+    en: 'Software Developer · Backend and Full Stack · Offensive Security and AppSec',
   } as Loc,
   bio: {
     pt: [
-      'Engenheiro de software voltado para Segurança Ofensiva e Governança. Atuo em pentests autorizados, análise de vulnerabilidades e desenvolvimento de ferramentas próprias, unindo mentalidade Red Team com defesa em profundidade.',
+      'Desenvolvedor de software backend e full stack, com foco em APIs REST, integrações entre sistemas, ERP e automação de processos. Atuo de ponta a ponta: entendo a regra de negócio, modelo os dados, construo as APIs e integro os sistemas que precisam conversar entre si. O diferencial é a segurança: venho de pentest e AppSec e desenvolvo pensando como atacante desde o código.',
       'Top 6% no ranking global do TryHackMe e em preparação para o OSCP. Gosto de automatizar o tedioso, documentar o achado e transformar conhecimento técnico em conteúdo que a comunidade usa.',
     ],
     en: [
-      'Software engineer focused on Offensive Security and Governance. I run authorized pentests, vulnerability analysis and build custom tooling, pairing a Red Team mindset with defense in depth.',
+      'Backend and full stack software developer, focused on REST APIs, system integrations, ERP and process automation. I work end to end: I understand the business rules, model the data, build the APIs and integrate the systems that need to talk to each other. My edge is security: I come from pentest and AppSec and build with an attacker mindset from the code up.',
       'Top 6% on TryHackMe worldwide and preparing for the OSCP. I automate the tedious, document the finding, and turn technical knowledge into content the community actually uses.',
     ],
   } as Loc<string[]>,
@@ -23,7 +23,7 @@ export const profile = {
     { value: 6, suffix: '%', label: { pt: 'Top TryHackMe', en: 'Top TryHackMe' } as Loc },
     { value: 5, suffix: '', label: { pt: 'Projetos públicos', en: 'Public projects' } as Loc },
     { value: 256, suffix: '+', label: { pt: 'Aulas documentadas', en: 'Lessons documented' } as Loc },
-    { value: 34, suffix: '', label: { pt: 'Certificações', en: 'Certifications' } as Loc },
+    { value: 37, suffix: '', label: { pt: 'Certificações', en: 'Certifications' } as Loc },
   ],
   contacts: [
     { kind: 'github', label: { pt: 'GitHub', en: 'GitHub' } as Loc, value: '@douglascshun', href: 'https://github.com/douglascshun' },
@@ -71,8 +71,8 @@ export const timeline: TimelineItem[] = [
     tag: 'edu',
     title: { pt: 'MBA em Segurança da Informação', en: 'MBA in Information Security' },
     body: {
-      pt: 'Pós-graduação cobrindo do networking à governança (LGPD/GDPR), CyberOps, CSIRT, Cloud e IoT security. Módulos 1-3 concluídos.',
-      en: 'Graduate program spanning networking to governance (LGPD/GDPR), CyberOps, CSIRT, Cloud and IoT security. Modules 1-3 completed.',
+      pt: 'Pós-graduação cobrindo do networking à governança (LGPD/GDPR), CyberOps, CSIRT, Cloud e IoT security. Concluído em 2026.',
+      en: 'Graduate program spanning networking to governance (LGPD/GDPR), CyberOps, CSIRT, Cloud and IoT security. Completed in 2026.',
     },
   },
   {
